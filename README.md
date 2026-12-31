@@ -63,6 +63,7 @@
 ## 🕵️ Monitoring & Reliability
 - [Prometheus + Grafana](https://prometheus.io/) – Monitoring LLM system health.  
 - [LLM Observability Guide (Weights & Biases)](https://wandb.ai/site/articles/observability-for-llms) – Logging, tracing, debugging.  
+- [NeoMundi OpenTelemetry integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/otel) — Connects OpenTelemetry instrumentation with behavioral measurements for AI applications.
 - Fault tolerance in distributed training – [DeepSpeed Fault Tolerance](https://deepspeed.readthedocs.io/en/latest/fault_tolerance.html).  
 
 ---
