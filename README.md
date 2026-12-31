@@ -63,6 +63,7 @@
 ## 🕵️ Monitoring & Reliability
 - [Prometheus + Grafana](https://prometheus.io/) – Monitoring LLM system health.  
 - [LLM Observability Guide (Weights & Biases)](https://wandb.ai/site/articles/observability-for-llms) – Logging, tracing, debugging.  
+- [NeoMundi Python SDK](https://github.com/neomundi-io/neomundi-python-sdk) — Instruments Python AI applications and retrieves runtime measurements through the NeoMundi API.
 - Fault tolerance in distributed training – [DeepSpeed Fault Tolerance](https://deepspeed.readthedocs.io/en/latest/fault_tolerance.html).  
 
 ---
